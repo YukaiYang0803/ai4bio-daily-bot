@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 1111,
+  "prefiltered": 68,
+  "judged": 66,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2611.40569",
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "score": 52.8
+    },
+    {
+      "arxiv_id": "2611.40221",
+      "title": "PedsFM: Learning Pediatric Trajectories at Native Physiological Resolution with a Hybrid Discrete-Continuous Architecture",
+      "score": 52.0
+    },
+    {
+      "arxiv_id": "2611.40040",
+      "title": "Do single-cell foundation models need 512 dimensions for one number?",
+      "score": 51.8
+    },
+    {
+      "arxiv_id": "2611.40761",
+      "title": "MGPO: Mutant Group Policy Optimization for Structure-Diverse Protein Reinforcement Learning",
+      "score": 51.5
+    },
+    {
+      "arxiv_id": "2611.40429",
+      "title": "Molecular Strings for LLM Reasoning: Unit-Query Alignment and Representational Locality as Design Principles",
+      "score": 50.3
+    }
+  ]
+}
