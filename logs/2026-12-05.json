@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 650,
+  "prefiltered": 42,
+  "judged": 41,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.05106",
+      "title": "TRACE: Continual Learning for Pretrained ECG Foundation Models",
+      "score": 50.5
+    },
+    {
+      "arxiv_id": "2605.07693",
+      "title": "Toward Better Geometric Representations for Molecule Generative Models",
+      "score": 50.3
+    },
+    {
+      "arxiv_id": "2612.05372",
+      "title": "Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy",
+      "score": 49.4
+    },
+    {
+      "arxiv_id": "2612.05361",
+      "title": "GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors",
+      "score": 46.8
+    },
+    {
+      "arxiv_id": "2612.05134",
+      "title": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+      "score": 44.2
+    }
+  ]
+}
