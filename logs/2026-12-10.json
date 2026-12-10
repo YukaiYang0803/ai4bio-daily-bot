@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 1348,
+  "prefiltered": 90,
+  "judged": 86,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2611.08086",
+      "title": "MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation",
+      "score": 57.8
+    },
+    {
+      "arxiv_id": "2612.08478",
+      "title": "SimpleFold2: Efficient Biomolecular Co-folding with Transformers",
+      "score": 55.0
+    },
+    {
+      "arxiv_id": "2610.22523",
+      "title": "Learning the Shared Latent Structure of Cryo-EM Inverse Problems",
+      "score": 54.3
+    },
+    {
+      "arxiv_id": "2612.11813",
+      "title": "Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning",
+      "score": 53.5
+    },
+    {
+      "arxiv_id": "2612.00782",
+      "title": "MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules",
+      "score": 52.0
+    }
+  ]
+}
