@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 1308,
+  "prefiltered": 78,
+  "judged": 74,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.16153",
+      "title": "Scaling laws are not universal for glucose foundation models",
+      "score": 52.2
+    },
+    {
+      "arxiv_id": "2512.13164",
+      "title": "A Semantically Enhanced Generative Foundation Model Improves Pathological Image Synthesis",
+      "score": 52.2
+    },
+    {
+      "arxiv_id": "2612.16251",
+      "title": "Structure-preserving and controllable molecular editing with reward-trained diffusion bridges",
+      "score": 51.5
+    },
+    {
+      "arxiv_id": "2607.06629",
+      "title": "STST-JEPA: Shallow-Target Spatio-Temporal Joint Embedding Prediction Architecture For EEG Self-Supervised Learning",
+      "score": 51.0
+    },
+    {
+      "arxiv_id": "2612.14467",
+      "title": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
+      "score": 50.5
+    }
+  ]
+}
