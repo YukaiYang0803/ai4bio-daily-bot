@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 590,
+  "prefiltered": 34,
+  "judged": 31,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.17340",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "score": 50.3
+    },
+    {
+      "arxiv_id": "2612.10485",
+      "title": "MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction",
+      "score": 49.0
+    },
+    {
+      "arxiv_id": "2611.03963",
+      "title": "ProteoCraft: Protein Design as Proposal-Verification Search",
+      "score": 48.9
+    },
+    {
+      "arxiv_id": "2612.16089",
+      "title": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
+      "score": 46.0
+    },
+    {
+      "arxiv_id": "2612.17203",
+      "title": "Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models",
+      "score": 44.5
+    }
+  ]
+}
