@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 1392,
+  "prefiltered": 75,
+  "judged": 74,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.24876",
+      "title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
+      "score": 54.7
+    },
+    {
+      "arxiv_id": "2612.23698",
+      "title": "R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design",
+      "score": 54.5
+    },
+    {
+      "arxiv_id": "2612.23572",
+      "title": "UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra",
+      "score": 53.5
+    },
+    {
+      "arxiv_id": "2612.24072",
+      "title": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data",
+      "score": 53.5
+    },
+    {
+      "arxiv_id": "2612.24164",
+      "title": "A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation",
+      "score": 52.0
+    }
+  ]
+}
