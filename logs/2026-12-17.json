@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 959,
+  "prefiltered": 53,
+  "judged": 47,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.25654",
+      "title": "Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla",
+      "score": 56.5
+    },
+    {
+      "arxiv_id": "2612.25540",
+      "title": "Skuld: a prokaryotic gene caller that weighs evidence from the genome, protein profiles and a protein language model",
+      "score": 51.2
+    },
+    {
+      "arxiv_id": "2612.25692",
+      "title": "ECG-CAST: Pretraining an ECG Foundation Model on Machine-Generated Interpretations",
+      "score": 50.7
+    },
+    {
+      "arxiv_id": "2612.23719",
+      "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+      "score": 49.8
+    },
+    {
+      "arxiv_id": "2612.23929",
+      "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
+      "score": 47.5
+    }
+  ]
+}
