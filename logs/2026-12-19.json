@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 721,
+  "prefiltered": 53,
+  "judged": 52,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.28622",
+      "title": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
+      "score": 62.8
+    },
+    {
+      "arxiv_id": "2612.28738",
+      "title": "A Foundation Model for Small-Molecule Annotation from Tandem Mass Spectra",
+      "score": 60.8
+    },
+    {
+      "arxiv_id": "2612.28900",
+      "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+      "score": 53.2
+    },
+    {
+      "arxiv_id": "2612.28043",
+      "title": "PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models",
+      "score": 52.8
+    },
+    {
+      "arxiv_id": "2612.27676",
+      "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
+      "score": 52.0
+    }
+  ]
+}
