@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 1160,
+  "prefiltered": 69,
+  "judged": 67,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.35952",
+      "title": "Geometric Deep Learning for Molecular Modelling and Design",
+      "score": 59.8
+    },
+    {
+      "arxiv_id": "2612.34411",
+      "title": "Universal Brain Model: scaling a single architecture across recording devices",
+      "score": 59.2
+    },
+    {
+      "arxiv_id": "2612.33788",
+      "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+      "score": 56.9
+    },
+    {
+      "arxiv_id": "2612.35451",
+      "title": "$Ï_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "score": 56.0
+    },
+    {
+      "arxiv_id": "2612.34783",
+      "title": "SPORE: Semantic-Aware Global Post-Training for Reusable Single-Cell Representations",
+      "score": 53.3
+    }
+  ]
+}
