@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 1183,
+  "prefiltered": 72,
+  "judged": 69,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.38195",
+      "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+      "score": 54.8
+    },
+    {
+      "arxiv_id": "2612.36468",
+      "title": "FreeDIA: Search-Free Pretraining for DIA De Novo Peptide Sequencing",
+      "score": 54.5
+    },
+    {
+      "arxiv_id": "2612.38557",
+      "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
+      "score": 53.5
+    },
+    {
+      "arxiv_id": "2612.36853",
+      "title": "Scaling Hessian Interatomic Potentials via Self-Distillation",
+      "score": 53.5
+    },
+    {
+      "arxiv_id": "2610.12010",
+      "title": "PulseBound: Future-Beat State Forecasting Under an Explicit Information Boundary",
+      "score": 51.8
+    }
+  ]
+}
