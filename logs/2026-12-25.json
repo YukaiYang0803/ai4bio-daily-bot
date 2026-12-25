@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 1089,
+  "prefiltered": 79,
+  "judged": 77,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2611.03165",
+      "title": "LaBraM at Scale: Scaling Data and Models for EEG Pretraining",
+      "score": 57.2
+    },
+    {
+      "arxiv_id": "2612.39699",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "score": 52.0
+    },
+    {
+      "arxiv_id": "2612.38435",
+      "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "score": 51.2
+    },
+    {
+      "arxiv_id": "2606.01767",
+      "title": "EvoBrain: Continual Learning of EEG Foundation Models Across Heterogeneous BCI Tasks",
+      "score": 50.5
+    },
+    {
+      "arxiv_id": "2611.37414",
+      "title": "PerturbOracle: Predicting Perturbation-Specific Responses via Biological Knowledge Kernels",
+      "score": 50.0
+    }
+  ]
+}
