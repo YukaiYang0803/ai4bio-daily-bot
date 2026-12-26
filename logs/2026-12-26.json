@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 613,
+  "prefiltered": 42,
+  "judged": 41,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.40956",
+      "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
+      "score": 49.0
+    },
+    {
+      "arxiv_id": "2601.22327",
+      "title": "Representing Molecules as 3D Neural Fields via Hypernetworks",
+      "score": 48.6
+    },
+    {
+      "arxiv_id": "2612.40173",
+      "title": "Endogenous negative controls resolve missing-control bias in human atlases",
+      "score": 48.0
+    },
+    {
+      "arxiv_id": "2612.40388",
+      "title": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
+      "score": 47.2
+    },
+    {
+      "arxiv_id": "2612.41086",
+      "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
+      "score": 46.3
+    }
+  ]
+}
