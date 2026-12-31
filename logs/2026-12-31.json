@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 1037,
+  "prefiltered": 60,
+  "judged": 57,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.48191",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "score": 52.7
+    },
+    {
+      "arxiv_id": "2611.11019",
+      "title": "Toward universal excited-state machine-learned potentials: a local excitation Hamiltonian for size consistency and transferability",
+      "score": 51.0
+    },
+    {
+      "arxiv_id": "2612.46051",
+      "title": "vNeuro: Foundation for EEG Vision Models",
+      "score": 50.5
+    },
+    {
+      "arxiv_id": "2612.47270",
+      "title": "Physics-informed learning of molecular mechanics force fields from first principles",
+      "score": 50.5
+    },
+    {
+      "arxiv_id": "2612.48044",
+      "title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+      "score": 50.0
+    }
+  ]
+}
