@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 892,
+  "prefiltered": 51,
+  "judged": 48,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2612.49778",
+      "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+      "score": 53.5
+    },
+    {
+      "arxiv_id": "2612.49822",
+      "title": "Deep generative modeling of protein-ligand induced fit with Riemannian diffusion bridges",
+      "score": 53.5
+    },
+    {
+      "arxiv_id": "2612.47794",
+      "title": "DrTab: Adapting Tabular Foundation Models for General, Industrial, and Scientific Applications via Diagnosis, Revision, and Re-reading",
+      "score": 48.2
+    },
+    {
+      "arxiv_id": "2605.09949",
+      "title": "Tracing the Emergence of Chirality in SMILES Translation Models",
+      "score": 46.8
+    },
+    {
+      "arxiv_id": "2612.48313",
+      "title": "CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations",
+      "score": 46.7
+    }
+  ]
+}
