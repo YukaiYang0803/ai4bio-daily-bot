@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "fetched": 615,
+  "prefiltered": 41,
+  "judged": 39,
+  "selected": 5,
+  "papers": [
+    {
+      "arxiv_id": "2512.19097",
+      "title": "DIVER-1: Scaling Intracranial EEG Foundation Models for Transferable Representations",
+      "score": 57.0
+    },
+    {
+      "arxiv_id": "2612.50359",
+      "title": "A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction",
+      "score": 55.0
+    },
+    {
+      "arxiv_id": "2612.50396",
+      "title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
+      "score": 48.0
+    },
+    {
+      "arxiv_id": "2612.51005",
+      "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "score": 47.2
+    },
+    {
+      "arxiv_id": "2612.49864",
+      "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+      "score": 47.0
+    }
+  ]
+}
